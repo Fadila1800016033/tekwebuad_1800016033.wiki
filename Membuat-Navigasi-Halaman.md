@@ -4,8 +4,11 @@
    tersebut ada 2 cara yang dapat kita lakukan yaitu dengan menggunakan Command Prompt atau secara manual. Namun yang saya 
    gunakan saat ini yaitu menggunakan Command Prompt,jika menggunakan Command Prompt kita hanya perlu menulis perintah 
    sebagai berikut : 
+
    **_"ng generate componet namafolder/namafolderuntukhalaman --module=tempat kita akan menyimpan folder tersebut 
    entryComponent=true"_**
+
+
    Namun jika kita terdapat erros seperti pada Gambar diatas kita hanya perlu menuliskan perintah sebagai berikut : 
    **_"ng generate component namafolder/namafolderuntukhalaman"_** 
    Maka jika Succes akan muncul tampila seperti Gambar 2 dibahawah ini.
