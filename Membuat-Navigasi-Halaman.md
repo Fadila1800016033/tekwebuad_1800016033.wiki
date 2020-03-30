@@ -74,3 +74,10 @@
    ![6](https://user-images.githubusercontent.com/62318507/77910656-b20e0180-72b9-11ea-8332-b93695146a28.PNG)
 
    Gambar 7
+
+7. Karena pada tampilan halaman utama terdapat 10 list Praktikum maka lakukan langkah yang sama untu membuat halaman 
+   navigasi untuk list yang lain.
+
+# Cara Memupload file yang baru dibuat ke gitHub menggunakan GitBash 
+
+ 
