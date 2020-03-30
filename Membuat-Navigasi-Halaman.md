@@ -78,6 +78,5 @@
 7. Karena pada tampilan halaman utama terdapat 10 list Praktikum maka lakukan langkah yang sama untu membuat halaman 
    navigasi untuk list yang lain.
 
-# Cara Memupload file yang baru dibuat ke gitHub menggunakan GitBash 
 
  
